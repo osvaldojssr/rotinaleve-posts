@@ -1,0 +1,22 @@
+# Fotos já usadas (não repetir)
+
+Registro das fotos de banco já publicadas ou agendadas. Antes de escolher uma foto nova, conferir aqui.
+
+## Pixabay
+- 2017/04/09/12/49/chicken-breast-filet-2215709 (post 01/12 12h)
+- 2018/10/25/15/41/yoga-3772674, 2016/02/16/19/26/exercise-1203896, 2016/02/16/19/26 (bridge, bola vermelha), 2017/11/18/05/02/yoga-2959226, 2019/09/20/09/11/break-4491215 (carrossel 02/12 6h30)
+- 2017/03/19/14/59/vegetables-salad-2156722 (post 02/12 12h)
+- 2020/09/13/11/48/retirement-5568037 (post 03/12 6h30)
+- 2016/08/18/18/40/salad-1603608, 2019/02/26/16/46/background-4022491, 2016/07/21/11/17/drink-1532300, 2016/08/25/19/50/vegetables-1620537, 2021/02/15/15/57/brazilian-food-6018342, 2017/05/11/19/44/fresh-fruits-2305192 (carrossel 03/12 12h)
+- 2019/04/14/17/54/woman-4127336 (post 04/12 6h30)
+- 2015/05/27/18/49/spaghetti-787043 (post 04/12 12h)
+- 2018/04/03/17/27/ease-3287361, 2021/11/15/10/55/motherhood-6797759, (bird-dog duas mulheres, fundo cinza), 2019/??/senior couple walking park (carrossel 05/12 6h30)
+- 2017/10/29/17/43/trout-2900325 (post 05/12 12h)
+- 2021/06/02/10/42/woman-6304184 (senhora mãos juntas: post 01/12 6h30 e capa do quiz)
+- 2016/02/18/16/44/weight-loss-1207556 (mulher no tapete laranja: tabela 27 dias)
+
+## Pexels
+- 7242885 e 7242918 (moça cacheada correndo na rua: carrossel da tabela)
+
+## Antes de 30/11
+Fotos dos carrosséis antigos (pastas fotos2, fotos3, fotos4) não foram registradas aqui.
