@@ -14,6 +14,7 @@ Registro das fotos de banco já publicadas ou agendadas. Antes de escolher uma f
 - 2017/10/29/17/43/trout-2900325 (post 05/12 12h)
 - 2021/06/02/10/42/woman-6304184 (senhora mãos juntas: post 01/12 6h30 e capa do quiz)
 - 2016/02/18/16/44/weight-loss-1207556 (mulher no tapete laranja: tabela 27 dias)
+- 2021/05/22/07/46/girl-6272771, 2018/10/25/16/34/yoga-3772783, 2017/08/02/20/24/woman-2573216, 2018/06/28/11/44/the-old-lady-3503684 (carrossel do produto, 01/12, postado manualmente + anúncio)
 
 ## Pexels
 - 7242885 e 7242918 (moça cacheada correndo na rua: carrossel da tabela)
