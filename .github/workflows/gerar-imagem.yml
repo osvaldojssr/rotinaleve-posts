@@ -1,0 +1,46 @@
+name: Gerar imagem no Gemini
+
+on:
+  workflow_dispatch:
+    inputs:
+      prompt:
+        description: "O que a imagem deve mostrar (sem pessoas, sem texto)"
+        required: true
+      nome:
+        description: "Nome curto do arquivo (ex.: fundo-receita-acai)"
+        required: false
+      formato:
+        description: "Proporção: 4:5 (post), 9:16 (story), 1:1"
+        required: false
+        default: "4:5"
+
+permissions:
+  contents: write
+
+concurrency:
+  group: gerar-imagem
+  cancel-in-progress: false
+
+jobs:
+  gerar:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - name: Gerar no Gemini
+        id: gerar
+        env:
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+          PROMPT: ${{ inputs.prompt }}
+          NOME: ${{ inputs.nome }}
+          FORMATO: ${{ inputs.formato }}
+        run: python3 scripts/gerar_imagem.py
+      - name: Salvar no repositório
+        env:
+          CAMINHO: ${{ steps.gerar.outputs.caminho }}
+        run: |
+          git config user.name "Rotina Leve"
+          git config user.email "osvaldojssr@users.noreply.github.com"
+          git add "$CAMINHO"
+          git commit -m "Imagem Gemini: $CAMINHO"
+          for i in 1 2 3; do git pull --rebase -q && git push -q && break; sleep 5; done
