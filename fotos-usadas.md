@@ -22,3 +22,4 @@ Registro das fotos de banco já publicadas ou agendadas. Antes de escolher uma f
 ## Antes de 30/11
 Fotos dos carrosséis antigos (pastas fotos2, fotos3, fotos4) não foram registradas aqui.
 - Leva 06–08/12 (posts 11–15): 2017/10/07/17/43/woman-2827317, 2024/12/01/12/19/food-9237109, 2015/12/03/16/46/salad-1075240, 2021/07/22/03/35/chicken-6484332, 2020/06/21/15/58/the-rice-and-beans-5325625, 2022/03/10/08/22/fruit-7059333, 2022/06/23/15/10/herbs-7280049, 2016/04/17/12/10/grilled-chicken-1334632, 2019/09/15/11/51/china-4478084, 2015/09/05/20/15/steps-925012, 2017/02/28/13/44/mobile-phone-2105780, 2020/06/23/17/03/hat-5333130, 2017/12/27/13/51/dog-3042719
+- Criativos de anúncio WhatsApp (03/12): 2017/08/06/12/52/woman-2592247, 2024/12/21/22/37/women-9283186, 2017/08/07/16/17/people-2605348, 2016/05/08/16/56/age-1379437, 2017/04/22/10/15/woman-2250970, 2022/01/23/23/43/couple-6962202, 2018/01/01/01/57/woman-3053492
